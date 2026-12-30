@@ -1,18 +1,21 @@
+> [!NOTE]
+> **Archived fork.** Active development of this fork has ended. The repository is preserved for reference. No further releases, support, or updates are currently planned for this fork. References to upstream work are historical, not commitments by this repository.
+
 # CS:SO Android Source Code
 Credits:
 Ported by ndke, den4iklovelinux, cherrybtw
 Mod author: PimonFeeD
 Source engine port author: nillerusr
 1.2 Updates: PowerSiderS
-Shitty fork by: Star1xr
+Fork by: Star1xr
 
-on this shitty fork
+## Historical development notes
 
-has useless full ci build and:
+The fork included CI builds and the following development work. Unchecked items were left incomplete.
 
-- [ ] dxvk native in its own branch (stopped the development. im tired of this shit. half complete, works but has bugs and is unplayable)
+- [ ] DXVK Native experiment on a separate branch (unfinished, buggy and not playable)
 
-- [ ] CSM (idk, maybe...) (https://github.com/celisej567/Fake-CSM-Mapbase)
+- [ ] CSM experiment (https://github.com/celisej567/Fake-CSM-Mapbase)
 
 - [ ] Vphysics jolt into main branch
 
@@ -108,7 +111,7 @@ This project is using waf buildsystem. If you have waf-related questions look ht
 - Menu does't show avatars (IDK why) sometimes show and sometimes no
 - you need `jpg` and ratio 1:1. put avatar in `csso/materials/vgui/logos` otherwise, it will show you error message
 
-# Current tasks
+# Historical upstream tasks
 - Rewrite materialsystem for OpenGL render
 - dxvk-native support
 - Elbrus port
